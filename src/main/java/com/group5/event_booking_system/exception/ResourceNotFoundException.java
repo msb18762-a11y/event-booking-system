@@ -1,4 +1,12 @@
+// Name: Francis Jatta | MatricNo.: 22616072 | Role: Exception Handling
 package com.group5.event_booking_system.exception;
 
-public class ResourceNotFoundException {
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+@ResponseStatus(HttpStatus.NOT_FOUND)
+public class ResourceNotFoundException extends RuntimeException {
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
 }
