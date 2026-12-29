@@ -1,4 +1,4 @@
-// Name: Aji | Matric: 22616029 | Role: Repositories
+// Name: Aji Amie Drammeh | Matric: 22616029 | Role: Repositories
 package com.group5.event_booking_system.repository;
 
 import com.group5.event_booking_system.entity.Event;
