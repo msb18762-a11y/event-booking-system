@@ -1,7 +1,5 @@
 // Name: Ramatoulie Sowe | Matric: 22616089 | Role: DTOs and Validation
 // EventDTO stores event details and applies validation rules to ensure that only valid event data is submitted.
-@Getter
-@Setter
 package com.group5.event_booking_system.dto;
 
 import jakarta.validation.constraints.*;
